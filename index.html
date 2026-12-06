@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Karolina Ioannidou 🔥</title>
+  <meta name="description" content="Το ιδιωτικό κανάλι της Karolina. Δωρεάν είσοδος.">
+  <meta property="og:title" content="Karolina Ioannidou 🔥">
+  <meta property="og:description" content="Μόνο για λίγους… Δωρεάν είσοδος.">
+  <meta property="og:image" content="https://karolinaioannidou.online/photo.jpg">
+  <meta property="og:url" content="https://karolinaioannidou.online">
+  <meta name="theme-color" content="#3d1a0a">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    /* ===== ΧΡΩΜΑΤΑ: golden sunset ===== */
+    :root {
+      --black: #140804;
+      --champ: #ffcf7a;
+      --champ-deep: #e0782f;
+      --silver: #d9d9d9;
+      --text: #f5f2ee;
+      --muted: #f0d2b4;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { height: 100%; }
+    body {
+      min-height: 100vh;
+      display: flex; align-items: center; justify-content: center;
+      color: var(--text);
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      padding: 24px;
+      overflow-x: hidden;
+      background:
+        radial-gradient(ellipse at 50% -5%, rgba(255,170,80,.45) 0%, transparent 55%),
+        radial-gradient(ellipse at 50% 120%, rgba(255,90,60,.22) 0%, transparent 55%),
+        linear-gradient(180deg, #6b2a0e 0%, #3d1a0a 50%, var(--black) 100%);
+      background-attachment: fixed;
+    }
+
+    /* ===== ΧΙΟΝΙ ===== */
+    #snow { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; }
+
+    /* ===== ΚΑΡΤΑ ===== */
+    .card {
+      position: relative; z-index: 1;
+      width: 100%; max-width: 420px;
+      padding: 42px 26px 30px;
+      text-align: center;
+      border-radius: 28px;
+      background: linear-gradient(180deg, rgba(60,26,10,.6), rgba(24,10,4,.85));
+      backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+      border: 1px solid rgba(255,207,122,.45);
+      box-shadow: 0 0 0 1px rgba(255,255,255,.03) inset, 0 25px 70px rgba(0,0,0,.75), 0 0 70px rgba(255,150,60,.25);
+    }
+
+    /* ===== ΦΩΤΟ ===== */
+    .avatar-wrap { position: relative; width: 140px; height: 140px; margin: 0 auto 22px; }
+    .avatar-ring {
+      position: absolute; inset: 0; border-radius: 50%;
+      background: conic-gradient(from 0deg, #fff3d1, var(--champ), var(--champ-deep), #ff5a3c, var(--champ), #fff3d1);
+      animation: spin 5s linear infinite;
+      filter: drop-shadow(0 0 18px rgba(255,170,80,.7));
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    .avatar, .avatar-fallback {
+      position: absolute; inset: 4px;
+      width: calc(100% - 8px); height: calc(100% - 8px);
+      border-radius: 50%; object-fit: cover; display: block;
+      border: 3px solid #2a1006;
+    }
+    .avatar-fallback { display: none; align-items: center; justify-content: center; background: #111; font-size: 48px; font-weight: 800; }
+
+    h1 {
+      font-family: "Cormorant Garamond", Georgia, serif;
+      font-style: italic; font-weight: 700;
+      font-size: clamp(34px, 10vw, 42px); line-height: 1.1; letter-spacing: .5px;
+      margin-bottom: 10px;
+      background: linear-gradient(90deg, #fff3d1, var(--champ), #ffb066, #fff3d1);
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    .meta {
+      display: inline-flex; align-items: center; gap: 7px;
+      font-size: 13px; color: var(--muted); letter-spacing: .4px;
+      margin-bottom: 18px; padding: 5px 13px; border-radius: 999px;
+      background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.08);
+    }
+    .online { width: 8px; height: 8px; border-radius: 50%; background: #3ddc84; box-shadow: 0 0 8px #3ddc84; }
+    .tagline { font-size: 16px; font-weight: 600; margin-bottom: 6px; }
+    .intro { color: var(--muted); font-size: 14px; margin-bottom: 30px; font-style: italic; }
+
+    /* ===== PREMIUM ΚΟΥΜΠΙ ===== */
+    .btn-wrap { animation: attention 2.4s ease-in-out infinite; transform-origin: center; will-change: transform, filter; }
+    @keyframes attention {
+      0%   { transform: scale(1);    filter: drop-shadow(0 0 0 rgba(255,150,60,0)); }
+      12%  { transform: scale(1.16); filter: drop-shadow(0 18px 28px rgba(0,0,0,.7)) drop-shadow(0 0 22px rgba(255,150,60,.7)); }
+      22%  { transform: scale(0.94); filter: drop-shadow(0 0 0 rgba(255,150,60,0)); }
+      32%  { transform: scale(1.12); filter: drop-shadow(0 14px 22px rgba(0,0,0,.65)) drop-shadow(0 0 18px rgba(255,150,60,.6)); }
+      42%  { transform: scale(1); }
+      48%  { transform: scale(1.04) translateX(-12px) rotate(-4deg); }
+      53%  { transform: scale(1.04) translateX(12px)  rotate(4deg); }
+      58%  { transform: scale(1.04) translateX(-10px) rotate(-3deg); }
+      63%  { transform: scale(1.04) translateX(10px)  rotate(3deg); }
+      68%  { transform: scale(1.02) translateX(-6px)  rotate(-1.5deg); }
+      73%  { transform: scale(1.02) translateX(6px)   rotate(1.5deg); }
+      78%  { transform: scale(1)    translateX(0)     rotate(0); }
+      100% { transform: scale(1); }
+    }
+    .btn {
+      position: relative; overflow: hidden;
+      display: flex; align-items: center; justify-content: center; gap: 12px;
+      text-decoration: none; color: #141110;
+      border-radius: 18px; padding: 18px;
+      background: linear-gradient(135deg, #ffe29a 0%, #ffb347 40%, #ff6a3d 100%);
+      box-shadow: 0 0 0 2px #fff3d1, 0 10px 30px rgba(0,0,0,.5), 0 0 45px rgba(255,140,60,.55);
+      transition: transform .15s ease;
+    }
+    .btn:active { transform: scale(.96); }
+    .btn::before {
+      content: ""; position: absolute; top: 0; left: -75%;
+      width: 50%; height: 100%;
+      background: linear-gradient(120deg, transparent, rgba(255,255,255,.8), transparent);
+      transform: skewX(-20deg);
+      animation: shine 2.4s ease-in-out infinite;
+    }
+    @keyframes shine { 0%, 55% { left: -75%; } 85%, 100% { left: 130%; } }
+    .tg-icon {
+      flex: 0 0 auto; width: 40px; height: 40px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      background: #2a1006; box-shadow: 0 3px 10px rgba(0,0,0,.35);
+    }
+    .tg-icon svg { width: 21px; height: 21px; margin-left: -2px; }
+    .btn-text { text-align: left; line-height: 1.25; position: relative; }
+    .badge { display: block; font-size: 10.5px; letter-spacing: 1.4px; font-weight: 800; color: #7a2e0e; margin-bottom: 3px; }
+    .label { display: block; font-size: 16px; font-weight: 800; }
+
+    .footer { margin-top: 26px; color: var(--muted); font-size: 12px; opacity: .75; letter-spacing: .3px; }
+
+    @media (prefers-reduced-motion: reduce) { .btn-wrap, .btn::before, .avatar-ring { animation: none; } }
+
+    /* ===== 18+ ΕΠΙΒΕΒΑΙΩΣΗ ===== */
+    body.locked .card { filter: blur(14px); pointer-events: none; user-select: none; }
+    .age-gate {
+      position: fixed; inset: 0; z-index: 10;
+      display: none; align-items: center; justify-content: center;
+      padding: 24px; background: rgba(0,0,0,.55);
+      backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px);
+    }
+    body.locked .age-gate { display: flex; }
+    .age-box {
+      width: 100%; max-width: 360px; text-align: center;
+      padding: 30px 24px 24px; border-radius: 24px;
+      background: linear-gradient(180deg, #4a1f0c, #1a0904);
+      border: 1px solid rgba(255,207,122,.5);
+      box-shadow: 0 25px 70px rgba(0,0,0,.8), 0 0 50px rgba(255,150,60,.25);
+      animation: popin .35s ease-out;
+    }
+    @keyframes popin { from { transform: scale(.9); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+    .age-badge {
+      width: 72px; height: 72px; margin: 0 auto 16px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 26px; font-weight: 800; color: #141110;
+      background: linear-gradient(135deg, #fff6ea, var(--champ));
+      box-shadow: 0 0 25px rgba(236,211,180,.4);
+    }
+    .age-box h2 { font-size: 21px; margin-bottom: 8px; }
+    .age-box p { font-size: 14px; color: var(--muted); margin-bottom: 22px; line-height: 1.5; }
+    .age-yes, .age-no {
+      display: block; width: 100%; border: 0; cursor: pointer;
+      font-family: inherit; font-size: 16px; font-weight: 800;
+      border-radius: 14px; padding: 15px;
+    }
+    .age-yes { color: #141110; margin-bottom: 10px; background: linear-gradient(135deg, #fff6ea, var(--champ) 50%, var(--champ-deep)); box-shadow: 0 0 0 2px rgba(255,255,255,.85), 0 8px 24px rgba(0,0,0,.5); }
+    .age-no { background: rgba(255,255,255,.07); color: var(--muted); font-weight: 600; }
+  </style>
+</head>
+<body class="locked">
+  <canvas id="snow"></canvas>
+
+  <div class="age-gate" role="dialog" aria-modal="true" aria-labelledby="age-title">
+    <div class="age-box">
+      <div class="age-badge">18+</div>
+      <h2 id="age-title">Είσαι 18 ετών και άνω;</h2>
+      <p>Η σελίδα απευθύνεται μόνο σε ενήλικες.<br>Επιβεβαίωσε την ηλικία σου για να συνεχίσεις.</p>
+      <button class="age-yes" type="button" id="age-yes">Ναι, είμαι 18+</button>
+      <button class="age-no" type="button" id="age-no">Όχι, έξοδος</button>
+    </div>
+  </div>
+
+  <main class="card">
+    <div class="avatar-wrap">
+      <div class="avatar-ring"></div>
+      <img class="avatar" src="photo.jpg" alt="Karolina"
+           onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+      <div class="avatar-fallback">K</div>
+    </div>
+
+    <h1>Karolina Ioannidou</h1>
+    <p class="meta"><span class="online"></span> online τώρα</p>
+
+    <p class="tagline">Δεν είναι για όλους…&nbsp;🔥</p>
+    <p class="intro">…μόνο για όσους τολμάνε&nbsp;👇</p>
+
+    <!-- ΚΟΥΜΠΙ: Telegram -->
+    <div class="btn-wrap">
+      <a class="btn" href="https://t.me/+EzncvBErGmljODQ8" target="_blank" rel="noopener">
+        <span class="tg-icon">
+          <svg viewBox="0 0 24 24" fill="#ffb347" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.3-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13l-4.8-1.5c-1-.3-1.1-1 .2-1.5L20.5 2.8c.9-.3 1.7.2 1.4 1.5z"/></svg>
+        </span>
+        <span class="btn-text">
+          <span class="badge">ΔΩΡΕΑΝ</span>
+          <span class="label">Θέλω να μπω&nbsp;🔥</span>
+        </span>
+      </a>
+    </div>
+
+    <p class="footer">Μόνο 18+ · Δωρεάν είσοδος</p>
+  </main>
+
+  <script>
+    // ===== 18+ επιβεβαίωση: εμφανίζεται σε όλους, σε κάθε επίσκεψη =====
+    (function () {
+      document.body.classList.add('locked');
+      document.getElementById('age-yes').addEventListener('click', function () {
+        document.body.classList.remove('locked');
+      });
+      document.getElementById('age-no').addEventListener('click', function () {
+        window.location.href = 'https://www.google.com';
+      });
+      window.addEventListener('pageshow', function (e) {
+        if (e.persisted) document.body.classList.add('locked');
+      });
+    })();
+  </script>
+
+  <script>
+    // ===== Χιονάκια =====
+    (function () {
+      var c = document.getElementById('snow');
+      var ctx = c.getContext('2d');
+      var flakes = [], W, H, dpr = Math.min(window.devicePixelRatio || 1, 2);
+      function resize() {
+        W = window.innerWidth; H = window.innerHeight;
+        c.width = W * dpr; c.height = H * dpr;
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      }
+      function make(initial) {
+        return { x: Math.random() * W, y: initial ? Math.random() * H : -10,
+                 r: Math.random() * 2.4 + 0.7, s: Math.random() * 0.7 + 0.35,
+                 d: Math.random() * Math.PI * 2, o: Math.random() * 0.5 + 0.4 };
+      }
+      resize();
+      var count = W < 600 ? 70 : 130;
+      for (var i = 0; i < count; i++) flakes.push(make(true));
+      window.addEventListener('resize', resize);
+      function tick() {
+        ctx.clearRect(0, 0, W, H);
+        for (var i = 0; i < flakes.length; i++) {
+          var f = flakes[i];
+          f.d += 0.01; f.y += f.s; f.x += Math.sin(f.d) * 0.5;
+          if (f.y > H + 10) flakes[i] = make(false);
+          ctx.beginPath(); ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+          ctx.fillStyle = 'rgba(255,214,140,' + f.o + ')';
+          ctx.shadowColor = 'rgba(255,170,80,.9)'; ctx.shadowBlur = f.r * 2;
+          ctx.fill();
+        }
+        requestAnimationFrame(tick);
+      }
+      if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) tick();
+    })();
+  </script>
+</body>
+</html>
